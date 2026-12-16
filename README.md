@@ -2,7 +2,7 @@
 <h4 align="center">temperature: 8.21℃
 
 
-humidity: 76%
+humidity: 74%
 
 
 weather:Clouds</h4>
