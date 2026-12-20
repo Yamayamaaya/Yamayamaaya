@@ -1,12 +1,12 @@
 <h1 align="center">Good Evening 👋, I'm Yamayamaaya</h1>
-<h4 align="center">temperature: 2.32℃
+<h4 align="center">temperature: 1.4℃
 
 
-humidity: 93%
+humidity: 94%
 
 
-weather:Rain</h4>
-<h3 align="center"><img align="center" width=10% src = "https://github.com/Yamayamaaya/Yamayamaaya/assets/100800509/88d46e58-a771-48fc-b1e3-aa80add5833c"></h3>
+weather:Snow</h4>
+<h3 align="center"><img align="center" width=10% src = "https://github.com/Yamayamaaya/Yamayamaaya/assets/100800509/d1e3d163-212a-4c12-8a41-c114713a6373"></h3>
 <h3 align="center">A university student in Japan.</h3>
 
 <details><summary><h2>My Status:</h2></summary>
