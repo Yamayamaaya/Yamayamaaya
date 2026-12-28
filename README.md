@@ -1,8 +1,8 @@
 <h1 align="center">Good Evening 👋, I'm Yamayamaaya</h1>
-<h4 align="center">temperature: 7.76℃
+<h4 align="center">temperature: 6.98℃
 
 
-humidity: 53%
+humidity: 58%
 
 
 weather:Clear</h4>
